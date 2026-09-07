@@ -269,7 +269,7 @@
             updateButton.prop("disabled", false);
         }
 
-        //this is not used, jsut a way to triggere the visualizer. 
+        //this is not used, just a way to trigger the visualizer. 
         function startVisualizer() {
             var meter = createAudioMeter(audioContext, clipLevel, averaging, clipLag);
 
